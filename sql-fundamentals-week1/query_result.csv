@@ -1,0 +1,7 @@
+SELECT
+    "Order ID",
+    "Customer Name",
+    "Sub-Category",
+    "Sales"
+FROM sales
+WHERE "Sub-Category" IN ('Chairs', 'Tables', 'Binders');
